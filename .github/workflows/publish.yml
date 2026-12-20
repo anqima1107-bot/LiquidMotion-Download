@@ -1,0 +1,25 @@
+name: Publish verified Windows beta
+on:
+  push:
+    branches: [publish-windows-beta]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check archive and publish beta
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "c416203773d5faae279a71c2fd0167934c8a23cb199d982256a65b654652b256  LiquidMotion_Beta_Windows_x64.zip" | sha256sum -c -
+          unzip -t LiquidMotion_Beta_Windows_x64.zip
+          gh release create v1.0.0-beta.1 LiquidMotion_Beta_Windows_x64.zip --target main --prerelease \
+            --title "LiquidMotion 1.0 Beta · Windows x64 VST3" \
+            --notes-file NOTES.md
+          gh release download v1.0.0-beta.1 -p 'LiquidMotion_Beta_Windows_x64.zip' -D check
+          cmp LiquidMotion_Beta_Windows_x64.zip check/LiquidMotion_Beta_Windows_x64.zip
