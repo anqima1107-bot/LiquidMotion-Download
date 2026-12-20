@@ -8,6 +8,13 @@ Turn a drum pattern into falling drops, or let a stream follow the rise and fall
 
 **Droplet · Bubble · Rainfield · Stream · Gurgle · Wave**
 
+[![LiquidMotion · Bubble preset](LiquidMotion-preview.jpg)](https://github.com/anqima1107-bot/LiquidMotion-Download/releases/download/v1.0.0-beta.1/LiquidMotion-Demo.mp4)
+
+**[Download demo · 下载中英双语演示](https://github.com/anqima1107-bot/LiquidMotion-Download/releases/download/v1.0.0-beta.1/LiquidMotion-Demo.mp4)**　MP4 · 4 min · 34.7 MB
+
+Recorded with an earlier prototype. The current interface may look slightly different.  
+视频使用早期原型录制，界面与当前版本略有不同。
+
 ### Get started
 
 1. Unzip the download. Copy the entire `LiquidMotion.vst3` folder to the VST3 folder for your system.
