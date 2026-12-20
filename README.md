@@ -4,7 +4,13 @@
 
 [Windows x64](https://github.com/anqima1107-bot/LiquidMotion-Download/releases/download/v1.0.0-beta.1/LiquidMotion_Beta_Windows_x64.zip)　·　[macOS · Apple Silicon](https://github.com/anqima1107-bot/LiquidMotion-Download/releases/download/v1.0.0-beta.1/LiquidMotion_Beta_macOS_arm64.zip)　·　[中文说明](#中文说明)
 
-Turn a drum pattern into falling drops, or let a stream follow the rise and fall of a melody. LiquidMotion reshapes 23 real water recordings in real time, using the timing, energy and pitch of your audio.
+LiquidMotion 是一款实时音频插件，可将任意输入声音的质感转换为六类液态运动声音（水滴、气泡、雨、溪流、咕噜声、海浪）。
+
+项目使用 Python 开展了水声分类、时间结构分析及非水声对照分析三组机器学习实验。基于 JUCE 开发的插件可在声音转换过程中独立控制音高、时间结构和材质特征的保留程度。
+
+LiquidMotion is a real-time audio plug-in that transforms the texture of any input into six types of water sounds: droplets, bubbles, rain, streams, gurgles and waves.
+
+The project included three sets of machine learning experiments in Python covering water sound classification, temporal structure analysis and comparisons with non-water sounds. The JUCE plug-in lets you independently adjust how much of the source’s pitch, temporal structure and material character is retained during the transformation.
 
 **Droplet · Bubble · Rainfield · Stream · Gurgle · Wave**
 
@@ -35,7 +41,7 @@ Email [anqima1107@outlook.com](mailto:anqima1107@outlook.com?subject=LiquidMotio
 
 [下载 Windows 64 位 VST3 试用版](https://github.com/anqima1107-bot/LiquidMotion-Download/releases/download/v1.0.0-beta.1/LiquidMotion_Beta_Windows_x64.zip)　·　[下载 Mac 版（Apple 芯片）](https://github.com/anqima1107-bot/LiquidMotion-Download/releases/download/v1.0.0-beta.1/LiquidMotion_Beta_macOS_arm64.zip)
 
-让一段鼓点变成水滴，让流水跟着旋律起伏。LiquidMotion 用输入声音的节奏、强弱和音高变化，实时重组 23 段真实水声。所有素材已内嵌。
+23 段水声素材已内嵌，无需另行下载。
 
 1. 解压后，将整个 `LiquidMotion.vst3` 文件夹复制到对应目录。
    - Windows — `C:\Program Files\Common Files\VST3\`
