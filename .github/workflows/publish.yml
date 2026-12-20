@@ -1,0 +1,24 @@
+name: Publish verified Apple Silicon beta
+on:
+  push:
+    branches: [publish-macos-beta]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify the archive and publish it
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "e190eb891cedf7972982f7e3ad718da5d29886822b03d09124b31bb987bfee80  LiquidMotion_Beta_macOS_arm64.zip" | sha256sum -c -
+          unzip -t LiquidMotion_Beta_macOS_arm64.zip
+          gh release upload v1.0.0-beta.1 LiquidMotion_Beta_macOS_arm64.zip
+          gh release download v1.0.0-beta.1 -p 'LiquidMotion_Beta_macOS_arm64.zip' -D check
+          cmp LiquidMotion_Beta_macOS_arm64.zip check/LiquidMotion_Beta_macOS_arm64.zip
+          gh release edit v1.0.0-beta.1 --title "LiquidMotion 1.0 Beta · Windows x64 & macOS arm64" --notes-file README.md
