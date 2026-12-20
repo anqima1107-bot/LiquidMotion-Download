@@ -1,0 +1,23 @@
+name: Publish bilingual demo
+on:
+  push:
+    branches: [publish-demo]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify and publish video
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat demo.0[0-3] > LiquidMotion-Demo.mp4
+          echo "70eb015acfcb85599cfa0d2d01b5dbd6cffa3785d1c0508fd2205b15083bfb63  LiquidMotion-Demo.mp4" | sha256sum -c -
+          gh release upload v1.0.0-beta.1 LiquidMotion-Demo.mp4
+          gh release download v1.0.0-beta.1 -p LiquidMotion-Demo.mp4 -D check
+          cmp LiquidMotion-Demo.mp4 check/LiquidMotion-Demo.mp4
