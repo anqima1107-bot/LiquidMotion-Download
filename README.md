@@ -1,2 +1,37 @@
-# LiquidMotion-Download
-LiquidMotion · A VST3 effect that turns rhythm and melody into water sounds. Beta downloads and installation guide.
+# LiquidMotion
+
+**Windows x64 · VST3 · Beta**　[Download / 下载试用版](https://github.com/anqima1107-bot/LiquidMotion-Download/releases/download/v1.0.0-beta.1/LiquidMotion_Beta_Windows_x64.zip)　·　[中文说明](#中文说明)
+
+Turn a drum pattern into falling drops, or let a stream follow the rise and fall of a melody. LiquidMotion reshapes 23 real water recordings in real time, using the timing, energy and pitch of your audio.
+
+**Droplet · Bubble · Rainfield · Stream · Gurgle · Wave**
+
+### Get started
+
+1. Unzip the download. Copy the entire `LiquidMotion.vst3` folder to `C:\Program Files\Common Files\VST3\`.
+2. Rescan VST3 plug-ins in your DAW and insert LiquidMotion on an audio track.
+3. Click **Start Free 7-Day Trial**. The trial works offline.
+
+Try **Droplet** on short, percussive sounds and **Stream** on a single melodic line. This research prototype can follow some rhythms more closely than pitch changes. Windows DAW compatibility is still being tested.
+
+### Permanent licence
+
+Email [anqima1107@outlook.com](mailto:anqima1107@outlook.com?subject=LiquidMotion%20licence) for pricing and purchase. Licences are issued manually for up to three active computers. Keep your Machine ID out of public posts.
+
+---
+
+## 中文说明
+
+[下载 Windows 64 位 VST3 试用版](https://github.com/anqima1107-bot/LiquidMotion-Download/releases/download/v1.0.0-beta.1/LiquidMotion_Beta_Windows_x64.zip)
+
+让一段鼓点变成水滴，让流水跟着旋律起伏。LiquidMotion 用输入声音的节奏、强弱和音高变化，实时重组 23 段真实水声。所有素材已内嵌。
+
+1. 解压后，将整个 `LiquidMotion.vst3` 文件夹复制到 `C:\Program Files\Common Files\VST3\`。
+2. 在 DAW 中重新扫描 VST3，把插件插入有声音的音轨。
+3. 点击 **Start Free 7-Day Trial**，即可离线试用 7 天。
+
+可以先用 **Droplet** 试一段敲击声，再用 **Stream** 试一段单音旋律。目前是研究原型，节奏通常比音高更容易保留。Windows 版仍在进行 DAW 兼容性测试。
+
+**购买永久授权**请发邮件至 [anqima1107@outlook.com](mailto:anqima1107@outlook.com?subject=LiquidMotion%20licence)。授权由人工签发，最多同时激活 3 台电脑。请勿在公开页面发送机器码。
+
+Sound credits / 素材署名见压缩包内的 `SOUND_ASSET_CREDITS.txt`。
